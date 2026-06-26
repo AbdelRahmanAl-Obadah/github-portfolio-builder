@@ -17,4 +17,4 @@ colorama>=0.4.6
 # Testing
 pytest>=8.1.0
 pytest-cov>=5.0.0
-pytest-mock>=3.14.0
+pytest-mock>=3.15.1
